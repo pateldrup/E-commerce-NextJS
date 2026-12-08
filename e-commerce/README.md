@@ -2,7 +2,7 @@
 
 A complete, full-stack Next.js (App Router) e-commerce storefront and admin management portal built with TypeScript, Tailwind CSS, MongoDB with Mongoose, Auth.js v5, Zustand, React Hook Form, and Zod.
 
-- **Deployed App:** _[Add your Vercel deployment URL here]_
+- **Deployed App:** https://storefront-ecommerce-tawny.vercel.app
 - **Test Admin Account:** `admin@example.com` / `Admin@12345` (override via `SEED_ADMIN_PASSWORD` before seeding)
 - **Test Customer Account:** `user@example.com` / `User@12345` (override via `SEED_USER_PASSWORD` before seeding)
 
